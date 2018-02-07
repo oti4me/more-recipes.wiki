@@ -6,7 +6,7 @@ Branches being created should have the following format:
 
 #Example
 
-chore/123504557/heal-the-world
+`chore/123504557/heal-the-world`
 
 The story type indicates the context of the branch and should be written in full and with lowercase letters:
 
